@@ -1,0 +1,8 @@
+[{
+  "relation": ["delegate_permission/common.handle_all_urls"],
+  "target": {
+    "namespace": "android_app",
+    "package_name": "io.github.bwndy27538_afk.twa",
+    "sha256_cert_fingerprints": ["20:AC:4D:28:5E:D4:47:69:AC:58:FB:60:E5:FB:10:0D:59:2C:F3:12:49:79:FF:67:D1:BC:FD:AD:3E:5A:5C:57"]
+  }
+}]
